@@ -382,7 +382,6 @@ test-results/
 **/test-results/
 artifacts/
 **/artifacts/
-.reasonix/
 /graft/
 /.ignore
 !docs/user/
